@@ -371,25 +371,25 @@
   /* ---------- contact ---------- */
   .contact{padding:0 0 80px}
   .contact-panel{
-    background:var(--accent);color:var(--accent-ink);border-radius:22px;
+    background:#0a0d11;color:#eef2f6;border:1px solid #26313e;border-radius:22px;
     padding:56px;position:relative;overflow:hidden;
   }
   .contact-panel::before{
     content:"";position:absolute;inset:0;pointer-events:none;
-    background-image:radial-gradient(rgba(23,18,4,.14) 1px,transparent 1.4px);
+    background-image:radial-gradient(rgba(238,242,246,.13) 1px,transparent 1.4px);
     background-size:24px 24px;
     -webkit-mask-image:linear-gradient(to left,black,transparent 55%);
             mask-image:linear-gradient(to left,black,transparent 55%);
   }
   .contact-panel > *{position:relative}
-  .contact .sec-index{color:var(--accent-ink);opacity:.75}
+  .contact .sec-index{color:var(--accent)}
   .contact h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;max-width:36rem}
-  .contact p{color:#3d2f0d;max-width:38rem;margin:16px 0 32px;font-size:1.07rem;font-weight:600}
-  .btn-dark{background:#171204;color:#f7ead0}
-  .btn-dark:hover{opacity:.88}
-  .btn-ghost-amber{background:transparent;color:var(--accent-ink);border-color:rgba(23,18,4,.45)}
-  .btn-ghost-amber:hover{border-color:rgba(23,18,4,.85)}
-  .copied{color:var(--accent-ink);font-weight:800;font-size:.95rem;margin:18px 0 0;min-height:1.5em}
+  .contact p{color:#aeb9c5;max-width:38rem;margin:16px 0 32px;font-size:1.07rem;font-weight:600}
+  .btn-dark{background:var(--accent);color:var(--accent-ink)}
+  .btn-dark:hover{background:var(--accent-hover)}
+  .btn-ghost-amber{background:transparent;color:#eef2f6;border-color:#33414f}
+  .btn-ghost-amber:hover{border-color:#5a6b7c}
+  .copied{color:var(--accent);font-weight:800;font-size:.95rem;margin:18px 0 0;min-height:1.5em}
   @media (max-width:640px){
     .contact{padding-bottom:56px}
     .contact-panel{padding:36px 24px;border-radius:18px}
